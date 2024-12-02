@@ -28,7 +28,7 @@ my first text
 
 <div align="left"> 
 	<a href="https://www.aparat.com/v/l83212t?playlist=8394168"> 
-		<img src="https://img.aparat.com/8394168/0.jpg" style="width:100%;"> 
+		<img src="https://img.aparat.com/playlisti/8394168/0.jpg" style="width:100%;"> 
 	</a> 
 </div>
 

@@ -27,11 +27,10 @@ my first text
 </div>
 
 <div align="left"> 
-	<a href="https://www.aparat.com/v/NXshy"> 
-		<img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;"> 
+	<a href="https://www.aparat.com/v/l83212t?playlist=8394168"> 
+		<img src="https://img.aparat.com/vi/8394168/0.jpg" style="width:100%;"> 
 	</a> 
 </div>
-
 
 
 ### This is a long Title for a place to link to!
